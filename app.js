@@ -1,9 +1,7 @@
-
 // ## 1. Alerts – Welcome Message
 
 alert('Welcome TO Our School Website');
 alert('Have a Nice Day');
-
 
 // ## 2. Variables for Strings – Student Information
 
@@ -18,7 +16,6 @@ document.write("Father Name: " + fatherName + "<br>");
 document.write("Class: " + studentClass + "<br>");
 document.write("School Name: " + schoolName + "<br>");
 
-
 // ## 3. Variables for Numbers – Student Marks
 
 let math = Number(prompt("Enter your Maths Marks"));
@@ -31,7 +28,6 @@ let studentPercentage = (total / 400) * 100;
 
 console.log(`Your Total Marks are ${total}`);
 console.log(`Your Percentage is ${studentPercentage}%`);
-
 
 // ## 4. Variable Names – Legal and Illegal
 
@@ -82,7 +78,6 @@ else {
 
 }
 
-
 // ## 6. Variables for Strings – Favourite Things
 
 let favouriteColor = prompt("Enter your Favourite Color");
@@ -112,7 +107,6 @@ console.log("Eggs Price: " + eggs + " Rupees");
 console.log("Milk Price: " + milk + " Rupees");
 console.log("Total Grocery Bill: " + totalAmount + " Rupees");
 
-
 // ## 8. Variables for Numbers – Birthday
 
 let balloons = 13;
@@ -124,14 +118,12 @@ console.log("Total Balloons: " + balloons);
 console.log("Total Guests: " + totalGuests);
 console.log("Balloons Per Guest: " + balloonsPerGuest);
 
-
 // ## 9. Alerts – School Announcement
 
 alert("Welcome to Our School!");
 alert("Dear Students! Tomorrow is a Holiday.");
 alert("Get Ready for the School Trip!");
 alert("Sports Day Announcement: Participate and Enjoy!");
-
 
 // ## 10. Variable Names – Shopping Store
 
@@ -167,7 +159,6 @@ let birthdayMessage = "Happy Birthday " + friendName +
     "! May your life be full of happiness, success and joy.";
 
 console.log(birthdayMessage);
-
 
 // ## 13. Student Result System
 
