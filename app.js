@@ -196,7 +196,7 @@ else {
 // Final Student Profile Alert
 alert(
     "===== STUDENT RESULT =====\n\n" +
-    "Student Name: " + name + "\n" +
+    "Name: " + name + "\n" +
     "Class: " + studentClassName + "\n" +
     "Maths Marks: " + maths + "\n" +
     "English Marks: " + english + "\n" +
