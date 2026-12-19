@@ -190,7 +190,7 @@ let maximumMarks = 300;
 let favourite = prompt("Enter your Favourite Subject");
 
 // 6. Percentage
-let percentage = (totalMarks / maximumMarks) * 100;
+let percantage = (totalMarks / maximumMarks) * 100;
 
 // 7. Final Result
 
@@ -206,7 +206,7 @@ if (
 ) {
     result = "Invalid Marks!";
 }
-else if (percentage >= 33) {
+else if (percantage >= 33) {
     result = "Congratulations! You Passed";
 }
 else {
@@ -223,7 +223,7 @@ alert(
     "English Marks: " + english + "\n" +
     "Computer Marks: " + computer + "\n" +
     "Total Marks: " + totalMarks + "/" + maximumMarks + "\n" +
-    "Percentage: " + percentage.toFixed(2) + "%\n" +
+    "Percantage: " + percentage.toFixed(2) +%\n" +
     "Favourite Subject: " + favourite + "\n\n" +
     "Final Result: " + result
 );
