@@ -156,7 +156,7 @@ let birthdayMessage = "Happy Birthday " + friendName +
     "! May your life be full of happiness, success and joy.";
 
 console.log(birthdayMessage);
-// 1. Student Name
+// 1. Name
 let name = prompt("Enter Student Name");
 
 // 2. Student Class
