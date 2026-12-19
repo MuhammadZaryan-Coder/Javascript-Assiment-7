@@ -104,7 +104,7 @@ console.log("Total Grocery Bill: " + totalAmount + " Rupees <br>");
 
 // ## 15. Variables for Numbers – Birthday
 
-let balloons = 30;
+let balloons = 13;
 let totalGuests = 15;
 
 let balloonsPerGuest = balloons / totalGuests;
@@ -151,31 +151,11 @@ console.log("Rectangle Area: " + rectangleArea + " cm²");
 
 // ## 19. Concatenating Text Strings – Birthday Wish
 
-let friendName = "Ali";
+let friendName = prompt("Enter your friendNmae");
 let birthdayMessage = "Happy Birthday " + friendName +
     "! May your life be full of happiness, success and joy.";
 
 console.log(birthdayMessage);
-
-
-// ## 20. Prompts + Alerts – Simple Student Profile
-
-let studentName = prompt("Enter your Name");
-let studentClass = prompt("Enter your Class");
-let age = Number(prompt("Enter your Age"));
-let favouriteSubject = prompt("Enter your Favourite Subject");
-
-alert(
-    "Welcome to Our School!\n" +
-    "Student Name: " + studentName + "\n" +
-    "Class: " + studentClass + "\n" +
-    "Age: " + age + " Years\n" +
-    "Favourite Subject: " + favouriteSubject
-);
-
-
-// ## Bonus Activity – Mini School Management System
-
 // 1. Student Name
 let name = prompt("Enter Student Name");
 
